@@ -1,41 +1,45 @@
 # Aetheris Physics Lab
 
-An interactive physics and optics sandbox for exploring light, gravity, and general relativity.
+**An interactive physics and optics sandbox for exploring light, gravity, and general relativity.**
 
-## Overview
-
-Aetheris Physics Lab is a desktop simulation environment built for experimenting with optical systems and physical phenomena through interactive visualizations.
-
-Explore how light behaves, experiment with optical components, and investigate gravitational effects in an interactive environment.
+Aetheris Physics Lab is a Windows desktop application that lets you experiment with physical phenomena through interactive simulations and visualizations.
 
 ## Features
 
 - **Optics Sandbox:** Experiment with light and optical systems.
-- **2D Physics:** Explore physical interactions through visual simulations.
-- **Gravity Simulation:** Experiment with gravitational effects.
-- **General Relativity:** Explore gravitational phenomena through relativistic simulations.
-- **Material Editor:** Customize materials used in simulations.
-- **Presets:** Quickly load predefined simulation configurations.
-- **Telemetry Graphs:** Visualize simulation data and behavior.
-
-## Screenshots
-
-Screenshots coming soon.
+- **2D Physics:** Explore physical interactions through interactive simulations.
+- **Gravity:** Experiment with gravitational effects.
+- **General Relativity:** Explore relativistic gravitational phenomena.
+- **Material Editor:** Customize simulation materials.
+- **Presets:** Load predefined simulation configurations.
+- **Telemetry Graphs:** Visualize simulation data.
 
 ## Installation
 
-Download the latest Windows installer from the [Releases](https://github.com/Ben14P/aetheris-physics-lab/releases) page.
+Aetheris Physics Lab is distributed as a Windows installer.
 
-Run the installer and follow the prompts.
+1. Visit the [Releases](https://github.com/Ben14P/aetheris-physics-lab/releases) page.
+2. Download the latest `Aetheris Physics Lab Setup.exe`.
+3. Run the installer.
+4. Launch Aetheris Physics Lab.
+
+No Node.js installation or manual source code compilation is required to use the installed application.
+
+## Screenshots
+
+Screenshots will be added soon.
 
 ## Development
 
+Want to explore or modify the source code?
+
 ### Requirements
 
+- Windows
 - Node.js
 - npm
 
-### Setup
+### Getting Started
 
 Clone the repository:
 
@@ -50,13 +54,13 @@ Install dependencies:
 npm install
 ```
 
-Start the development environment:
+Start the development server:
 
 ```bash
 npm run dev
 ```
 
-### Build
+### Building
 
 Build the application:
 
@@ -64,7 +68,7 @@ Build the application:
 npm run build
 ```
 
-Build the Windows desktop installer:
+Build the Windows installer:
 
 ```bash
 npm run build:win
@@ -77,10 +81,10 @@ npm run build:win
 - Vite
 - Electron
 
-## Platform
+## Platform Support
 
-Currently developed for Windows desktop.
+Currently available for Windows desktop.
 
-## License
+## Repository
 
-License information coming soon.
+[github.com/Ben14P/aetheris-physics-lab](https://github.com/Ben14P/aetheris-physics-lab)
