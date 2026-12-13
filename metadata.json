@@ -1,0 +1,5 @@
+{
+  "name": "Aetheris Physics Lab",
+  "description": "Interactive 2D physics, optics, and general relativistic gravitational simulation laboratory with real equations and numerical solvers.",
+  "requestFramePermissions": []
+}
