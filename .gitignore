@@ -2,7 +2,8 @@
 node_modules/
 
 # Build output
-build/
+build/*
+!build/icon.ico
 dist/
 release/
 win-unpacked/
